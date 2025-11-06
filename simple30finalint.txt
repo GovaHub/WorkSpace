@@ -1,0 +1,97 @@
+est Scenario	Test Case Name	Test Case Description	Test Steps	Test Data	Test Result
+1>CRM → Sales Integration	Validate CRM lead syncs to Sales module	Ensure that new leads created in CRM automatically appear in the Sales module	
+1. Create new lead in CRM
+2. Check Sales module for lead	Lead details (Name, Email)
+	Lead appears in Sales module
+
+CRM → Marketing Automation	Verify CRM contact triggers marketing email	When a CRM contact meets campaign criteria, an automated email is sent	1. Add contact to CRM
+2. Assign campaign
+3. Check for email trigger	Contact email	Email triggered successfully
+
+Marketing → CRM Sync	Confirm campaign responses are logged in CRM	Ensure that campaign interactions in Marketing reflect in CRM contact record	1. Launch campaign
+2. Track contact click
+3. Check CRM contact	Campaign name	CRM shows campaign interaction
+
+Sales → Service Automation	Verify closed deals create service tickets	When a deal is marked “Closed Won,” a ticket is created in the Service module	1. Close deal in Sales
+2. Check Service module	Deal ID	Ticket created successfully
+
+Service → CRM Update	Check feedback updates CRM record	When feedback is submitted via Service, it updates CRM notes	1. Submit feedback in Service
+2. Verify CRM notes update	Feedback form	CRM record updated
+
+Marketing → Sales Lead Creation	Verify campaign form creates sales lead	Leads from campaigns should be automatically created in Sales	1. Submit campaign form
+2. Check Sales leads	Contact info	Lead created successfully
+
+CRM → Service Priority Assignment	Validate ticket priority sync from CRM	High-value clients in CRM create high-priority tickets in Service	1. Create high-value contact
+2. Log service issue	Contact type	Ticket marked High priority
+
+CRM → Marketing Contact Sync	Ensure new CRM contact syncs to Marketing list	Contacts created in CRM are auto-added to Marketing list	1. Create contact in CRM
+2. Check Marketing list	Contact name	Contact appears in Marketing
+
+Sales → Marketing Notification	Verify new deal triggers marketing notification	When a deal is created in Sales, a Marketing alert is sent	1. Create new deal
+2. Check Marketing alerts	Deal details	Notification triggered
+
+Marketing → CRM Contact Creation	Check campaign sign-up creates CRM contact	Form sign-up via campaign should add new CRM contact	1. Fill campaign form
+2. Check CRM	Form info	Contact created in CRM
+
+Service → Notification Workflow	Validate status update notifies Marketing	When service ticket is resolved, a marketing email is sent	1. Resolve ticket
+2. Check email notification	Ticket ID	Notification email sent
+
+CRM → Marketing Drip Trigger	Verify drip campaign starts for new lead	Creating a new lead should start a drip campaign automatically	1. Add lead in CRM
+2. Verify campaign trigger	Lead email	Drip campaign initiated
+
+Marketing → CRM Bounce Log	Confirm email bounces are logged in CRM	When email bounces, it should update CRM contact record	1. Send campaign
+2. Track bounce
+3. Check CRM	Email address	Bounce logged in CRM
+
+CRM → Marketing Workflow Trigger	Validate workflow trigger for contact stage	When contact moves stage, marketing automation triggers	1. Change contact stage
+2. Check automation	Contact status	Automation triggered
+
+Sales → Service Follow-up	Verify follow-up ticket auto-creation	Closed deals should auto-create follow-up tickets	1. Close deal
+2. Check Service tickets	Deal ID	Ticket created
+
+CRM → Marketing Preference Sync	Ensure email preferences sync to Marketing	Updating CRM preferences updates Marketing system	1. Update email preference in CRM
+2. Check Marketing	Contact preference	Synced successfully
+
+Marketing → Sales Dashboard Log	Verify campaign performance reflects in Sales dashboard	Sales dashboard should display campaign leads & metrics	1. Run campaign
+2. Check dashboard	Campaign data	Dashboard updated
+
+Service → CRM Feedback Update	Validate service feedback syncs to CRM	Feedback ratings in Service update CRM contact info	1. Submit feedback
+2. Check CRM contact	Feedback form	Rating updated
+
+CRM → Marketing List Update	Confirm CRM list changes reflect in Marketing	Adding/removing contacts in CRM list should sync to Marketing	1. Edit CRM list
+2. Check Marketing	Contact list	Synced successfully
+
+Sales → Email Reminder Automation	Verify automated reminders for pending deals	Pending deals should trigger auto-reminder emails	1. Create pending deal
+2. Wait for trigger	Deal date	Reminder sent
+
+Marketing → CRM Task Creation	Validate engagement creates CRM task	When lead clicks campaign link, task auto-created in CRM	1. Send email
+2. Lead clicks link
+3. Check CRM	Campaign link	Task created
+
+CRM → Marketing Alert	Verify CRM updates trigger alert	Updating key CRM field should notify Marketing	1. Edit contact status
+2. Check alerts	Contact ID	Alert triggered
+
+Service → Sales Dashboard Update	Ensure service completion updates sales metrics	Closing service tickets should reflect on Sales dashboard	1. Close ticket
+2. Check dashboard	Ticket ID	Metrics updated
+
+Marketing → Sales Notification	Confirm lead conversion triggers Sales notification	Converted lead from Marketing sends alert to Sales	1. Convert lead
+2. Check Sales alerts	Lead info	Notification received
+
+CRM → Automated Email Trigger	Verify contact tag triggers automation email	When tag added to contact, email should trigger	1. Add tag
+2. Verify email trigger	Tag name	Email sent
+
+CRM → Marketing Automation Stop	Ensure unsubscribed contact halts automation	Unsubscribed contacts should stop receiving campaign emails	1. Unsubscribe contact
+2. Check campaign	Contact email	Campaign stopped
+
+Marketing → CRM Campaign Log	Validate campaign actions update CRM	Clicks and opens from Marketing log to CRM	1. Send campaign
+2. Check contact activity	Campaign ID	Activity updated
+
+CRM → Service Escalation	Verify unresolved issues auto-escalate	Unresolved tickets for CRM contacts should escalate after 48 hrs	1. Create ticket
+2. Leave unresolved
+3. Wait 48 hrs	Ticket info	Escalation triggered
+
+Sales → Marketing Re-Engagement	Confirm stale leads re-enter campaign	Leads inactive for 30 days should rejoin marketing flow	1. Identify inactive lead
+2. Run automation	Lead ID	Campaign re-triggered
+
+Marketing → CRM Data Update	Validate CRM reflects marketing data changes	Marketing updates should reflect back to CRM contacts	1. Update field in Marketing
+2. Check CRM	Contact field	Data synced successfully.
