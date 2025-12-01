@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="9" passed="9" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-10-29T10:28:29 IST" name="EngageBay.Suite" finished-at="2025-10-29T10:32:07 IST" duration-ms="218291">
+    <groups>
+    </groups>
+    <test started-at="2025-10-29T10:28:29 IST" name="Test" finished-at="2025-10-29T10:32:07 IST" duration-ms="218291">
+      <class name="auto.generic.execution.System3">
+        <test-method is-config="true" signature="configBC()[pri:0, instance:auto.generic.execution.System3@7a5ceedd]" started-at="2025-10-29T10:30:49 IST" name="configBC" finished-at="2025-10-29T10:30:50 IST" duration-ms="1144" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBC -->
+        <test-method is-config="true" signature="configBM()[pri:0, instance:auto.generic.execution.System3@7a5ceedd]" started-at="2025-10-29T10:30:50 IST" name="configBM" finished-at="2025-10-29T10:30:56 IST" duration-ms="6307" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBM -->
+        <test-method signature="createTasks()[pri:0, instance:auto.generic.execution.System3@7a5ceedd]" started-at="2025-10-29T10:30:56 IST" name="createTasks" finished-at="2025-10-29T10:31:19 IST" duration-ms="22934" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createTasks -->
+        <test-method is-config="true" signature="configAC()[pri:0, instance:auto.generic.execution.System3@7a5ceedd]" started-at="2025-10-29T10:31:19 IST" name="configAC" finished-at="2025-10-29T10:31:19 IST" duration-ms="532" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configAC -->
+      </class> <!-- auto.generic.execution.System3 -->
+      <class name="auto.generic.execution.smoke">
+        <test-method is-config="true" signature="configBC()[pri:0, instance:auto.generic.execution.smoke@5b799640]" started-at="2025-10-29T10:31:42 IST" name="configBC" finished-at="2025-10-29T10:31:43 IST" duration-ms="1153" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBC -->
+        <test-method is-config="true" signature="configBM()[pri:0, instance:auto.generic.execution.smoke@5b799640]" started-at="2025-10-29T10:31:43 IST" name="configBM" finished-at="2025-10-29T10:31:48 IST" duration-ms="5710" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBM -->
+        <test-method signature="AddingContact()[pri:0, instance:auto.generic.execution.smoke@5b799640]" started-at="2025-10-29T10:31:48 IST" name="AddingContact" finished-at="2025-10-29T10:31:55 IST" duration-ms="6753" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- AddingContact -->
+        <test-method is-config="true" signature="configBM()[pri:0, instance:auto.generic.execution.smoke@5b799640]" started-at="2025-10-29T10:31:55 IST" name="configBM" finished-at="2025-10-29T10:31:58 IST" duration-ms="2394" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBM -->
+        <test-method signature="Formslist()[pri:0, instance:auto.generic.execution.smoke@5b799640]" started-at="2025-10-29T10:31:58 IST" name="Formslist" finished-at="2025-10-29T10:32:01 IST" duration-ms="3810" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Formslist -->
+        <test-method is-config="true" signature="configBM()[pri:0, instance:auto.generic.execution.smoke@5b799640]" started-at="2025-10-29T10:32:01 IST" name="configBM" finished-at="2025-10-29T10:32:03 IST" duration-ms="1803" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBM -->
+        <test-method signature="landingPage()[pri:0, instance:auto.generic.execution.smoke@5b799640]" started-at="2025-10-29T10:32:03 IST" name="landingPage" finished-at="2025-10-29T10:32:07 IST" duration-ms="3363" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- landingPage -->
+        <test-method is-config="true" signature="configAC()[pri:0, instance:auto.generic.execution.smoke@5b799640]" started-at="2025-10-29T10:32:07 IST" name="configAC" finished-at="2025-10-29T10:32:07 IST" duration-ms="499" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configAC -->
+      </class> <!-- auto.generic.execution.smoke -->
+      <class name="auto.generic.execution.Integration1">
+        <test-method is-config="true" signature="configBC()[pri:0, instance:auto.generic.execution.Integration1@4201c465]" started-at="2025-10-29T10:31:19 IST" name="configBC" finished-at="2025-10-29T10:31:21 IST" duration-ms="1056" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBC -->
+        <test-method is-config="true" signature="configBM()[pri:0, instance:auto.generic.execution.Integration1@4201c465]" started-at="2025-10-29T10:31:21 IST" name="configBM" finished-at="2025-10-29T10:31:27 IST" duration-ms="6615" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBM -->
+        <test-method signature="editContact()[pri:0, instance:auto.generic.execution.Integration1@4201c465]" started-at="2025-10-29T10:31:27 IST" name="editContact" finished-at="2025-10-29T10:31:41 IST" duration-ms="13922" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- editContact -->
+        <test-method is-config="true" signature="configAC()[pri:0, instance:auto.generic.execution.Integration1@4201c465]" started-at="2025-10-29T10:31:41 IST" name="configAC" finished-at="2025-10-29T10:31:42 IST" duration-ms="528" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configAC -->
+      </class> <!-- auto.generic.execution.Integration1 -->
+      <class name="auto.generic.execution.Integration2">
+        <test-method is-config="true" signature="configBC()[pri:0, instance:auto.generic.execution.Integration2@673fdbce]" started-at="2025-10-29T10:29:51 IST" name="configBC" finished-at="2025-10-29T10:29:52 IST" duration-ms="1192" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBC -->
+        <test-method is-config="true" signature="configBM()[pri:0, instance:auto.generic.execution.Integration2@673fdbce]" started-at="2025-10-29T10:29:52 IST" name="configBM" finished-at="2025-10-29T10:29:59 IST" duration-ms="6982" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBM -->
+        <test-method signature="DuplicateAContact()[pri:0, instance:auto.generic.execution.Integration2@673fdbce]" started-at="2025-10-29T10:29:59 IST" name="DuplicateAContact" finished-at="2025-10-29T10:30:19 IST" duration-ms="20389" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- DuplicateAContact -->
+        <test-method is-config="true" signature="configAC()[pri:0, instance:auto.generic.execution.Integration2@673fdbce]" started-at="2025-10-29T10:30:19 IST" name="configAC" finished-at="2025-10-29T10:30:20 IST" duration-ms="418" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configAC -->
+      </class> <!-- auto.generic.execution.Integration2 -->
+      <class name="auto.generic.execution.Integration3">
+        <test-method is-config="true" signature="configBC()[pri:0, instance:auto.generic.execution.Integration3@5965d37]" started-at="2025-10-29T10:30:20 IST" name="configBC" finished-at="2025-10-29T10:30:21 IST" duration-ms="1108" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBC -->
+        <test-method is-config="true" signature="configBM()[pri:0, instance:auto.generic.execution.Integration3@5965d37]" started-at="2025-10-29T10:30:21 IST" name="configBM" finished-at="2025-10-29T10:30:27 IST" duration-ms="6227" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBM -->
+        <test-method signature="SendEmailToContact()[pri:0, instance:auto.generic.execution.Integration3@5965d37]" started-at="2025-10-29T10:30:27 IST" name="SendEmailToContact" finished-at="2025-10-29T10:30:48 IST" duration-ms="21090" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SendEmailToContact -->
+        <test-method is-config="true" signature="configAC()[pri:0, instance:auto.generic.execution.Integration3@5965d37]" started-at="2025-10-29T10:30:48 IST" name="configAC" finished-at="2025-10-29T10:30:49 IST" duration-ms="520" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configAC -->
+      </class> <!-- auto.generic.execution.Integration3 -->
+      <class name="auto.generic.execution.System2">
+        <test-method is-config="true" signature="configBC()[pri:0, instance:auto.generic.execution.System2@4d1bf319]" started-at="2025-10-29T10:28:29 IST" name="configBC" finished-at="2025-10-29T10:28:31 IST" duration-ms="2274" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBC -->
+        <test-method is-config="true" signature="configBM()[pri:0, instance:auto.generic.execution.System2@4d1bf319]" started-at="2025-10-29T10:28:31 IST" name="configBM" finished-at="2025-10-29T10:28:37 IST" duration-ms="6200" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBM -->
+        <test-method signature="createDeals()[pri:0, instance:auto.generic.execution.System2@4d1bf319]" started-at="2025-10-29T10:28:37 IST" name="createDeals" finished-at="2025-10-29T10:29:12 IST" duration-ms="34884" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createDeals -->
+        <test-method is-config="true" signature="configAC()[pri:0, instance:auto.generic.execution.System2@4d1bf319]" started-at="2025-10-29T10:29:12 IST" name="configAC" finished-at="2025-10-29T10:29:13 IST" duration-ms="394" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configAC -->
+      </class> <!-- auto.generic.execution.System2 -->
+      <class name="auto.generic.execution.System1">
+        <test-method is-config="true" signature="configBC()[pri:0, instance:auto.generic.execution.System1@1a245833]" started-at="2025-10-29T10:29:13 IST" name="configBC" finished-at="2025-10-29T10:29:14 IST" duration-ms="1156" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBC -->
+        <test-method is-config="true" signature="configBM()[pri:0, instance:auto.generic.execution.System1@1a245833]" started-at="2025-10-29T10:29:14 IST" name="configBM" finished-at="2025-10-29T10:29:21 IST" duration-ms="6683" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBM -->
+        <test-method signature="createForms()[pri:0, instance:auto.generic.execution.System1@1a245833]" started-at="2025-10-29T10:29:21 IST" name="createForms" finished-at="2025-10-29T10:29:50 IST" duration-ms="29604" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createForms -->
+        <test-method is-config="true" signature="configAC()[pri:0, instance:auto.generic.execution.System1@1a245833]" started-at="2025-10-29T10:29:50 IST" name="configAC" finished-at="2025-10-29T10:29:51 IST" duration-ms="484" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configAC -->
+      </class> <!-- auto.generic.execution.System1 -->
+    </test> <!-- Test -->
+  </suite> <!-- EngageBay.Suite -->
+</testng-results>
